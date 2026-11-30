@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>🔬 Fiji Capstone Challenge</title>
+
+    <link rel="stylesheet" href="dist/reset.css" />
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/black.css" />
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <section>
+                <section data-markdown id="title-slide">
+                    <textarea data-template>
+                        <div style="display: flex;">
+                            <div style="background-image: url('./media/vertical-banner.png'); width: 20%; background-size: cover;">
+                            </div>
+                            <div style="margin: 20px">
+                                <div style="display: flex; justify-content: space-between;">
+                                    <div style="flex: 1; text-align:left;">
+                                        <img src="./media/EPFL_Logo_184X53.svg" alt="EPFL" style="height: 35px;"><img>
+                                    </div>
+                                    <div>
+                                        <img src="./media/EPFL_Unités_Center-for-imaging_dark.png" alt="EPFL Center for Imaging" style="height: 65px;"></img>
+                                    </div>
+                                    <div style="flex: 1; text-align:right;">
+                                        <img src="./media/fiji-icon.webp" alt="FCO" style="height: 50px;"><img>
+                                    </div>
+                                </div>
+                                <div style="border: 1px solid white; border-radius: 10px; padding: 30px 10px; line-height: 150%; width: 100%">
+                                    <h1 style="font-size: 52px;">🔬 Fiji Capstone Challenge</h1>
+                                    <h2 style="font-size: 42px;">Blood cells analysis</h2>
+                                </div>
+                                <div style="font-size: 24px; padding: 10px; text-align:center; margin: 0 auto; display: inline-block;">
+                                    <p><strong>3 December 2026 - 16:00-17:15</strong></p>
+                                    <p>Mallory Wittwer (Presenter)</p>
+                                    <p style="font-size: 18px;"><img src="./media/by.svg" alt="CC By logo" style="height: 55px;"></img><br><em>EPFL Center for Imaging, 2026</em></p>
+                                </div>
+                            </div>
+                        </div>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Objectives of the challenge
+
+                        <div style="display: flex; gap: 40px; justify-content: center; margin: 100px 0px;">
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                🎓 Apply what you've learned so far in image analysis
+                            </div>
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                🔬 Make your analysis reproducible with Fiji macros
+                            </div>
+                        </div>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Dataset
+
+                        15 brightfield microscopy images of stained **red blood cells** and **white blood cells**, at 100X magnification
+
+                        <img src="./media/cells.png" height="360px"></img>
+                        <small><em>Dataset source: <a href="https://www.nature.com/articles/s41598-021-04426-x" target="_blank">Kouzehkanan, Z. et al. (2022)</a></em></small>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### The challenge
+
+                        As always, we start with the scientific questions:
+                        
+                        <div style="display: flex; gap: 40px; justify-content: center;">
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 10px;">
+                                <img src="./media/count.png" height="200px"></img>
+                                <p style="font-size: 0.8em;">Q1. How many <strong>white blood cells</strong> are there in the images? What is there average size (in pixels)?</p>
+                            </div>
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 10px;">
+                                <img src="./media/fraction.png" height="200px"></img>
+                                <p style="font-size: 0.8em;">Q2. What is the <strong>surface fraction</strong> of the slide covered with cells (red or white) in the field of view?</p>
+                            </div>
+                        </div>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        #### Automate your analysis with Fiji Macros
+                        
+                        <video src="./media/macro_screencast.mp4" height="600px" autoplay loop muted playsinline></video>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Fiji Macros
+
+                        - are written in *ImageJ Macro Language*
+                        - can be "recorded" from within Fiji
+                        - are saved as `.ijm` files
+                        - are edited and run from the *Script Editor*
+
+                        - LLMs can (maybe) help you write them
+
+                    </textarea>
+                </section>
+                
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Good luck!
+
+                        - The dataset is on [Google Drive]()
+                        - [ Instructions / hints are in the printed guide ]
+
+                        - Use the Fiji Assistant, or real TAs, if stuck
+
+                        We will review the challenge together at **🕔 17:00**
+
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Challenge Review
+
+                        - Link to solution macro?
+
+                        - Mermaid diagram?
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        ### Resources - to dive deeper
+
+                        - [Reproducible image handling and analysis](https://link.springer.com/article/10.15252/embj.2020105889)
+                        - [ImageJ Macro Language (Official Docs)](https://imagej.net/ij/developer/macro/macros.html)
+                        - [Introduction to Macro Programming](https://imagej.net/scripting/macro)
+                        - [CellPose (if you need to analyze cells)](https://www.cellpose.org/)
+                        
+                        - [Introduction to Python for Image Analysis](https://epfl-center-for-imaging.github.io/python-intro-images/lab/index.html?path=python-intro%2FContent.ipynb)
+
+                        <img src="./media/EPFL_Unités_Center-for-imaging_dark.png" alt="EPFL Center for Imaging" style="height: 85px;"></img>
+                    </textarea>
+                </section>
+                
+            </section>
+        </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js-mermaid-plugin@11.4.1/plugin/mermaid/mermaid.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            mermaid: {},
+            plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMermaid],
+        });
+    </script>
+</body>
+
+</html>
