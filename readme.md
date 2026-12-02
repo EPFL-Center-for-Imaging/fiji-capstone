@@ -42,7 +42,7 @@ Once you're ready, you can start developing your image analysis workflows to add
 
 ### Need any help?
 
-If you need help with the challenge, feel free to raise your hand and ask a teaching assistant for assistance or use the Fiji Assitant chat.
+If you need help with the challenge, feel free to raise your hand and ask a teaching assistant for assistance.
 
 **Good luck!**
 
@@ -142,3 +142,7 @@ Open the *Script Editor* with `File > New > Script...`. Save a new macro script,
 The two macros corresponding to the Fiji workflows described above can be downloaded from the following link: 
 
 [https://github.com/EPFL-Center-for-Imaging/fiji-capstone](https://github.com/EPFL-Center-for-Imaging/fiji-capstone)
+
+## Authors
+
+This workshop was prepared by the [EPFL Center for Imaging](https://imaging.epfl.ch/). For any questions or enquiries, please contact us by email at `imaging@epfl.ch`.
