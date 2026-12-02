@@ -49,6 +49,18 @@
 
                 <section data-markdown>
                     <textarea data-template>
+                        ### Workshop material
+
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; margin: 50px 0px;">
+                            <img src="./media/drive-icon.webp" style="height: 100px; margin: 0;"></img>
+                            <code>/fiji-capstone</code>
+                        </div>
+
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
                         ### Objectives of the challenge
 
                         <div style="display: flex; gap: 40px; justify-content: center; margin: 100px 0px;">
@@ -94,9 +106,10 @@
 
                 <section data-markdown>
                     <textarea data-template>
-                        #### Automate your analysis with Fiji Macros
+                        - Plugins > Macros > Record...
+                        - File > New > Script...
                         
-                        <video src="./media/macro_screencast.mp4" height="600px" autoplay loop muted playsinline></video>
+                        <img src="./media/macros-screenshot.png" alt="Macros" style="height: 500px;"></img>
                     </textarea>
                 </section>
 
@@ -104,24 +117,64 @@
                     <textarea data-template>
                         ### Fiji Macros
 
-                        - are written in *ImageJ Macro Language*
+                        - are written in the *ImageJ Macro Language*
                         - can be "recorded" from within Fiji
                         - are saved as `.ijm` files
+
                         - are edited and run from the *Script Editor*
 
-                        - LLMs can (maybe) help you write them
+                    </textarea>
+                </section>
 
+                <section data-markdown>
+                    <textarea data-template>
+                        Process > Batch > Macro...
+                        
+                        <img src="./media/batch-screenshot.png" alt="Batch" style="height: 500px;"></img>
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
+                        Loop over image files in a macro
+                        
+                        <img src="./media/for-loop.png" alt="Loops" style="height: 500px;"></img>
                     </textarea>
                 </section>
                 
                 <section data-markdown>
                     <textarea data-template>
+                        <h4>Inspecting the images<br>(quality control)</h4>
+
+                        <p style="font-size: 34px;">Are the images suitable for addressing your scientific questions?</p>
+                        
+                        <div style="display: flex; gap: 20px; justify-content: center; margin: 30px 0px; font-size: 34px;">
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                Similarities / differences between the images?
+                            </div>
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                Any imaging artefacts or foreign bodies?
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 20px; justify-content: center; margin: 50px 0px; font-size: 34px;">
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                Contrast / signal to noise ratio good enough?
+                            </div>
+                            <div style="flex: 1; border: 1px solid white; border-radius: 10px; padding: 20px;">
+                                Roughly, what will our image analysis pipeline be like?
+                            </div>
+                        </div>
+                        
+                    </textarea>
+                </section>
+
+                <section data-markdown>
+                    <textarea data-template>
                         ### Good luck!
 
-                        - The dataset is on [Google Drive]()
-                        - Instructions are summarized in the printed guide
+                        The instructions are summarized in the printed guide.
 
-                        - Ask TAs for help, or use the Fiji Assistant if stuck
+                        <img src="./media/guide.png" alt="Guide" style="height: 300px;"></img>
 
                         We will review the challenge together at **🕔 17:00**
 
