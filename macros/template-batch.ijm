@@ -1,4 +1,4 @@
-// #3 Macro script to resize images in batch
+// #3 Macro script to process images in batch
 
 // Ask the user for an input folder of images
 input = getDirectory("Choose folder with images (input)");
