@@ -20,8 +20,8 @@ for (i=0; i < fileList.length; i++) {
     run("Invert");
 
     // Create a file path for the resized image + save it
-    title = getTitle();
-    saveAs("TIF", output + title + ".tif");
+    stem = File.getNameWithoutExtension(file);
+    saveAs("TIF", output + stem + ".tif");
     
     // Close all windows
     close("*");

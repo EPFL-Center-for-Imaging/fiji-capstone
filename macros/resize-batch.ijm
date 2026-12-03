@@ -19,8 +19,8 @@ for (i=0; i < fileList.length; i++) {
     run("Scale...", "x=0.5 y=0.5 interpolation=Bilinear average create");
 
     // Create a file path for the resized image + save it
-    title = getTitle();
-    saveAs("PNG", output + title + ".png");
+    stem = File.getNameWithoutExtension(file);
+    saveAs("PNG", output + stem + ".png");
     
     // Close all windows
     close("*");
