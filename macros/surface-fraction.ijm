@@ -5,18 +5,21 @@
 // before running the macro
 // -------------------------------------------------------------
 
+// Current image name
+title = getTitle();
+
 // Split RGB color channels
 run("Split Channels");
 
 // We'll work on the green channel for cell segmentation,
 // and use the blue channel to segment the field of view 
-selectImage("dataset-resized (red)");
+selectImage(title + " (red)");
 close;
 
-selectImage("dataset-resized (blue)");
+selectImage(title + " (blue)");
 rename("blue");
 
-selectImage("dataset-resized (green)");
+selectImage(title + " (green)");
 rename("green");
 
 // Subtract a max projection to remove the dust on the lens
@@ -31,6 +34,7 @@ run("8-bit");
 // FoV analysis on the `blue` channel image
 selectImage("blue");
 rename("field of view");
+setAutoThreshold("Otsu dark");
 run("Convert to Mask", "method=Otsu background=Dark black");
 run("Fill Holes", "stack");
 run("Set Measurements...", "area redirect=None decimal=3");
